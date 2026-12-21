@@ -1,0 +1,109 @@
+{
+  "slug": "23_ventas_60_millones",
+  "titulo_youtube": "GTA 6 ya habría vendido 60 MILLONES: las cifras reales y las estimaciones",
+  "miniatura": [
+    "60",
+    "MILLONES"
+  ],
+  "descripcion": "¿Cuánto ha vendido GTA 6 en su primer mes? Separamos las cifras oficiales de Take-Two de las estimaciones de analistas, y lo comparamos con GTA V.\n#GTA6 #GTA6Ventas #TakeTwo",
+  "etiquetas": [
+    "gta 6 ventas",
+    "gta 6 copias vendidas",
+    "gta 6 60 millones",
+    "gta 6 record",
+    "gta 6 dinero",
+    "take two gta 6"
+  ],
+  "escenas": [
+    {
+      "titulo": "¿CUÁNTO VENDE?",
+      "dato": "60 M",
+      "puntos": [
+        "La cifra que circula",
+        "¿Es oficial?"
+      ],
+      "voz": "Seguro que has visto titulares diciendo que GTA seis ya ha vendido unos sesenta millones de copias. Es una cifra enorme, pero hay que tener cuidado: no es un dato oficial. En este vídeo separo lo que ha confirmado Take-Two de lo que son estimaciones de analistas."
+    },
+    {
+      "titulo": "LO OFICIAL",
+      "dato": "3.790 M$",
+      "puntos": [
+        "Ventas del primer día",
+        "32,5 M de unidades antes del lanzamiento"
+      ],
+      "voz": "Lo oficial es lo que anunció Take-Two el veinte de noviembre: tres mil setecientos noventa millones de dólares en ventas el primer día, apoyados en treinta y dos millones y medio de unidades vendidas antes del lanzamiento. Desde entonces, la compañía no ha publicado un total actualizado."
+    },
+    {
+      "titulo": "LAS ESTIMACIONES",
+      "dato": "≈ 61 M",
+      "puntos": [
+        "Estimación de Alinea Analytics",
+        "A mediados de diciembre"
+      ],
+      "voz": "Las cifras más recientes vienen de Alinea Analytics, una empresa de análisis de mercado. Su estimación habla de unos sesenta y un millones de copias a mediados de diciembre, con unos cinco mil cuatrocientos millones de dólares de ingresos. Otras webs dan cifras algo menores, de unos cincuenta y ocho millones."
+    },
+    {
+      "titulo": "POR CONSOLA",
+      "dato": "PS5 > XBOX",
+      "puntos": [
+        "≈ 47 M en PS5 (estimación)",
+        "≈ 15 M en Xbox (estimación)"
+      ],
+      "voz": "Según esa misma estimación, la gran mayoría se habría vendido en PlayStation cinco, con unos cuarenta y siete millones, frente a unos quince millones en Xbox Series. De nuevo: son estimaciones, no datos de Sony, Microsoft ni Take-Two."
+    },
+    {
+      "titulo": "¿POR QUÉ DIFIEREN?",
+      "dato": "≠",
+      "puntos": [
+        "Unidades distribuidas vs vendidas",
+        "Metodologías distintas"
+      ],
+      "voz": "¿Por qué no coinciden las cifras? Porque miden cosas distintas. Las compañías suelen contar unidades distribuidas a tiendas, mientras que los analistas estiman ventas a partir de sus propios datos de mercado. Así que conviene tomarlas como una orientación, no como un número exacto."
+    },
+    {
+      "titulo": "VS GTA V",
+      "dato": "GTA V",
+      "puntos": [
+        "Primer día de GTA V: más de 800 M$",
+        "GTA 6: casi 5 veces más"
+      ],
+      "voz": "Para ponerlo en contexto: GTA cinco hizo más de ochocientos millones de dólares en su primer día, en dos mil trece, y ya fue un récord histórico. GTA seis habría multiplicado esa cifra por casi cinco. Aunque hay que tener en cuenta la inflación y que el mercado es mucho más grande hoy."
+    },
+    {
+      "titulo": "¿RÉCORD?",
+      "dato": "RÉCORD",
+      "puntos": [
+        "Mayor lanzamiento de entretenimiento",
+        "Según Take-Two"
+      ],
+      "voz": "Take-Two lo ha presentado como el mayor lanzamiento de la historia del entretenimiento, por encima de cualquier película o disco. Es una afirmación de la propia compañía, pero con esas cifras, es difícil discutirla."
+    },
+    {
+      "titulo": "LA PRÓXIMA CIFRA",
+      "dato": "FEBRERO",
+      "puntos": [
+        "Resultados trimestrales de Take-Two",
+        "Ahí habrá datos oficiales"
+      ],
+      "voz": "¿Cuándo sabremos la cifra oficial? Lo más probable es que en la próxima presentación de resultados de Take-Two, que suele ser a principios de febrero. Ahí es donde la empresa da datos oficiales a sus inversores. Cuando salgan, haré un vídeo actualizado."
+    },
+    {
+      "titulo": "EL OJO CRÍTICO",
+      "dato": "CUIDADO",
+      "puntos": [
+        "Desconfía de cifras exactas",
+        "Busca la fuente"
+      ],
+      "voz": "Mi consejo: cuando veas una cifra de ventas, mira de dónde sale. Si no cita a Take-Two o a una empresa de análisis conocida, desconfía. En internet circulan muchos números inventados para conseguir clics."
+    },
+    {
+      "titulo": "TE LEO",
+      "dato": "¿Y TÚ?",
+      "puntos": [
+        "¿Hasta dónde llegará?",
+        "Suscríbete a Leonida Diario"
+      ],
+      "voz": "¿Hasta cuántos millones crees que llegará GTA seis? ¿Superará los doscientos de GTA cinco? Te leo en los comentarios. Si este vídeo te ha servido, suscríbete a Leonida Diario y activa la campana, porque cada semana subo guías, noticias y consejos de GTA seis. Nos vemos en Leonida."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "22_parches_diciembre",
+  "titulo_youtube": "GTA 6: los PARCHES de diciembre, qué arreglan (misiones bloqueadas, autoguardado y más)",
+  "miniatura": [
+    "NUEVO",
+    "PARCHE"
+  ],
+  "descripcion": "Repasamos las actualizaciones de GTA 6 de finales de noviembre y diciembre: misiones bloqueadas, autoguardado, el efecto de calor y otros fallos. Qué arreglan y qué sigue pendiente.\n#GTA6 #GTA6Parche #GTA6Update",
+  "etiquetas": [
+    "gta 6 parche",
+    "gta 6 actualizacion",
+    "gta 6 update",
+    "gta 6 1.003",
+    "gta 6 notas del parche",
+    "gta 6 bugs"
+  ],
+  "escenas": [
+    {
+      "titulo": "ACTUALIZA",
+      "dato": "PARCHES",
+      "puntos": [
+        "Dos actualizaciones importantes",
+        "30 nov y 8 dic"
+      ],
+      "voz": "Si llevas unos días sin encender GTA seis, toca actualizar. Desde el lanzamiento, Rockstar ha publicado varias actualizaciones, y las dos más importantes llegaron el treinta de noviembre y el ocho de diciembre. Te cuento qué arreglan y qué sigue pendiente, para que sepas si tu problema ya tiene solución."
+    },
+    {
+      "titulo": "30 DE NOVIEMBRE",
+      "dato": "1.003.000",
+      "puntos": [
+        "La grande",
+        "Bloqueos en todos los capítulos"
+      ],
+      "voz": "La del treinta de noviembre fue la grande. Según las notas publicadas, corrigió un número importante de errores que bloqueaban el progreso en todos los capítulos de la historia. Si antes te habías quedado atascado en una misión, lo primero es instalar esta actualización y volver a probar."
+    },
+    {
+      "titulo": "8 DE DICIEMBRE",
+      "dato": "1.003.001",
+      "puntos": [
+        "Más pequeña",
+        "Misiones y autoguardado"
+      ],
+      "voz": "La del ocho de diciembre es más pequeña, pero muy útil. Se centra en las misiones que se quedaban bloqueadas y en mejorar el autoguardado. Según los medios, el tamaño ronda los seiscientos megas en PlayStation cinco y casi dos gigas en Xbox, aunque varía según la región."
+    },
+    {
+      "titulo": "MISIONES",
+      "dato": "DESBLOQUEADAS",
+      "puntos": [
+        "Fully Catered",
+        "Power Play",
+        "The Cartel Heist"
+      ],
+      "voz": "Entre las misiones mencionadas en las notas están Fully Catered, Power Play y The Cartel Heist. Había jugadores que no podían completarlas por distintos fallos. Si era tu caso, actualiza, carga una partida anterior si hace falta, y vuelve a intentarlo."
+    },
+    {
+      "titulo": "EL CALOR",
+      "dato": "HEAT HAZE",
+      "puntos": [
+        "Efecto de calor que hacía temblar el paisaje",
+        "Corregido"
+      ],
+      "voz": "Otro arreglo muy comentado es el del efecto de calor, el llamado heat haze. Hacía que el paisaje lejano temblara de forma extraña, sobre todo en ciertas zonas. Era más un fallo visual que grave, pero molestaba mucho, y según las notas ya está corregido."
+    },
+    {
+      "titulo": "PERSONAJES",
+      "dato": "INVISIBLES",
+      "puntos": [
+        "Modelos fusionados o invisibles",
+        "Corregido"
+      ],
+      "voz": "También se corrigió un fallo que hacía que algunos personajes aparecieran fusionados o directamente invisibles. Y otro que podía dejar al jugador atrapado en ciertas situaciones. Son errores típicos de un mundo tan grande, y es buena señal que se estén resolviendo."
+    },
+    {
+      "titulo": "NÚMEROS DE VERSIÓN",
+      "dato": "≠",
+      "puntos": [
+        "1.003.001 en PS5",
+        "1.0.3.1 en Xbox",
+        "Mismo parche"
+      ],
+      "voz": "Un detalle que confunde a mucha gente: el número de versión cambia según la plataforma. En PlayStation aparece como uno punto cero cero tres punto cero cero uno, y en Xbox como uno punto cero punto tres punto uno. Es el mismo parche, no te preocupes si no coincide con lo que ves en vídeos de otra consola."
+    },
+    {
+      "titulo": "LO PENDIENTE",
+      "dato": "PENDIENTE",
+      "puntos": [
+        "Rendimiento a 30 fps",
+        "Sin fecha para el próximo"
+      ],
+      "voz": "¿Qué sigue pendiente? El rendimiento: el juego sigue apuntando a treinta imágenes por segundo, y no hay anuncio de un modo a sesenta. Además, el ritmo de parches se ha frenado y Rockstar no ha anunciado la fecha del siguiente. Así que, por ahora, paciencia."
+    },
+    {
+      "titulo": "CONSEJOS",
+      "dato": "CONSEJO",
+      "puntos": [
+        "Activa actualizaciones automáticas",
+        "Guarda en varias ranuras",
+        "Reporta a Rockstar"
+      ],
+      "voz": "Mis consejos: activa las actualizaciones automáticas en tu consola, guarda en varias ranuras por si algo falla, y si encuentras un error grave, repórtalo en la web de soporte de Rockstar. Las notas oficiales siempre se publican allí, así que es la fuente de referencia."
+    },
+    {
+      "titulo": "TE LEO",
+      "dato": "¿Y TÚ?",
+      "puntos": [
+        "¿Se ha arreglado tu problema?",
+        "Suscríbete a Leonida Diario"
+      ],
+      "voz": "Y tú, ¿se ha arreglado tu problema con estos parches o sigues teniendo algún fallo? Cuéntamelo en los comentarios, que así nos ayudamos entre todos. Si este vídeo te ha servido, suscríbete a Leonida Diario y activa la campana, porque cada semana subo guías, noticias y consejos de GTA seis. Nos vemos en Leonida."
+    }
+  ]
+}
