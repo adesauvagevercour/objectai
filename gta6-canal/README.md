@@ -40,7 +40,38 @@ videos/NN_nombre/
 19. **GTA 6: los SECRETOS y easter eggs que ha encontrado la comunidad** — 3:02 de voz, 10 escenas
 20. **GTA 6 ONLINE: ¿cuándo sale? Todo lo que se sabe tras el lanzamiento** — 2:49 de voz, 10 escenas
 
+21. **GTA 6 gana el GOTY: los 8 premios de The Game Awards 2026, explicados** — 2:43 de voz, 10 escenas
+22. **GTA 6: los PARCHES de diciembre, qué arreglan (misiones bloqueadas, autoguardado y más)** — 2:47 de voz, 10 escenas
+23. **GTA 6 ya habría vendido 60 MILLONES: las cifras reales y las estimaciones** — 2:40 de voz, 10 escenas
+24. **GTA 6 en PC: ¿llega en 2027? Lo que se sabe (y lo que es falso)** — 2:33 de voz, 10 escenas
+25. **GTA 6 ONLINE: ¿no llega hasta el verano de 2027? El nuevo informe, explicado** — 2:35 de voz, 10 escenas
+26. **Los coches MÁS RÁPIDOS de GTA 6 y dónde encontrarlos (Thrax, Zorrusso, Tempesta)** — 2:40 de voz, 10 escenas
+27. **GTA 6: cómo conseguir el PLATINO (55 trofeos, los más difíciles y cuánto se tarda)** — 2:31 de voz, 10 escenas
+28. **TODO lo que puedes hacer en GTA 6 además de la historia: actividades y coleccionables** — 2:14 de voz, 10 escenas
+29. **Las MEJORES ARMAS de GTA 6 al principio (y algunas GRATIS)** — 2:24 de voz, 10 escenas
+30. **¿Se pueden COMPRAR CASAS en GTA 6? Garajes, refugios y negocios explicados** — 2:24 de voz, 10 escenas
+
 Recomendación: sube 1–4 el jueves (búsquedas del día de salida: hora, idioma, espacio, precio) y el resto escalonado durante el fin de semana.
+
+
+## Enero 2027 (vídeos 21–30)
+
+Montados y listos para subir: `NN_nombre_FINAL.mp4` + `miniatura.png` + `NN_nombre_subtitulos_es.srt` + título, descripción y etiquetas en `guion.md`. Calendario sugerido, a las 18:00 (hora de Madrid):
+
+| Fecha | Vídeo |
+|---|---|
+| sáb 2 ene | 21 · GOTY en The Game Awards |
+| mar 5 ene | 22 · Parches de diciembre |
+| vie 8 ene | 26 · Coches más rápidos |
+| lun 11 ene | 25 · Online en verano de 2027 |
+| jue 14 ene | 29 · Mejores armas |
+| dom 17 ene | 23 · Ventas: 60 millones |
+| mié 20 ene | 27 · Platino y trofeos |
+| sáb 23 ene | 24 · GTA 6 en PC |
+| mar 26 ene | 30 · Comprar casas y garajes |
+| vie 29 ene | 28 · Actividades y coleccionables |
+
+Datos verificados con fuentes publicadas hasta el 21 de diciembre de 2026 (Game Awards: Beebom, IBTimes; parches: tbreak, Engadget, RockstarINTEL; ventas: Take-Two 20/11 y estimaciones de Alinea Analytics; online: informe de Kotaku del 9/12; PC: GamesBeat, Hypebeast; guías: GTABase, VGC, Dexerto, GamesRadar, KeenGamer). Las guías (coches, armas, trofeos, coleccionables, garajes) usan cifras de guías publicadas que no siempre coinciden: los guiones lo dicen. Antes de publicar cada vídeo, comprueba si Rockstar ha anunciado algo nuevo (online, PC, parches).
 
 ## Antes de publicar — revisa esto
 
