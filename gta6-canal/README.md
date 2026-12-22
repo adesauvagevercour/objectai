@@ -51,27 +51,47 @@ videos/NN_nombre/
 29. **Las MEJORES ARMAS de GTA 6 al principio (y algunas GRATIS)** — 2:24 de voz, 10 escenas
 30. **¿Se pueden COMPRAR CASAS en GTA 6? Garajes, refugios y negocios explicados** — 2:24 de voz, 10 escenas
 
+31. **GTA 6: todas las RADIOS y la mejor música de Leonida (cuál escuchar)** — 2:17 de voz, 10 escenas
+32. **Los ATRACOS de GTA 6: cuántos hay, cuánto pagan y cómo prepararlos (sin spoilers)** — 2:18 de voz, 10 escenas
+33. **GTA 6: cómo ROBAR tiendas, CAJEROS y BANCOS (guía para ganar dinero)** — 2:18 de voz, 10 escenas
+34. **GTA 6: los mejores BARCOS, AVIONES, HELICÓPTEROS y MOTOS (y cómo conseguirlos)** — 2:22 de voz, 10 escenas
+35. **GTA 6: ROPA, PELO, TATUAJES y GIMNASIO, cómo personalizar a Jason y Lucia** — 2:16 de voz, 10 escenas
+36. **GTA 6: CAZA, PESCA y ANIMALES, cómo ganar dinero con la naturaleza (caimanes incluidos)** — 2:21 de voz, 10 escenas
+37. **Vice City vs MIAMI real: los lugares REALES de GTA 6 que puedes visitar** — 2:15 de voz, 10 escenas
+38. **15 cosas que GTA 6 NO te explica: trucos y mecánicas ocultas** — 2:06 de voz, 10 escenas
+39. **El MÓVIL de GTA 6: todas las APPS y cómo funcionan las redes sociales** — 2:10 de voz, 10 escenas
+40. **GTA 6 Edición ULTIMATE: ¿merece la pena pagar la mejora ahora?** — 2:16 de voz, 10 escenas
 Recomendación: sube 1–4 el jueves (búsquedas del día de salida: hora, idioma, espacio, precio) y el resto escalonado durante el fin de semana.
 
 
-## Enero 2027 (vídeos 21–30)
+## Enero 2027 (vídeos 21–40)
 
 Montados y listos para subir: `NN_nombre_FINAL.mp4` + `miniatura.png` + `NN_nombre_subtitulos_es.srt` + título, descripción y etiquetas en `guion.md`. Calendario sugerido, a las 18:00 (hora de Madrid):
 
 | Fecha | Vídeo |
 |---|---|
 | sáb 2 ene | 21 · GOTY en The Game Awards |
+| dom 3 ene | 33 · Robar tiendas, cajeros y bancos |
 | mar 5 ene | 22 · Parches de diciembre |
+| mié 6 ene | 38 · 15 trucos que el juego no explica |
 | vie 8 ene | 26 · Coches más rápidos |
+| sáb 9 ene | 34 · Barcos, aviones, helicópteros y motos |
 | lun 11 ene | 25 · Online en verano de 2027 |
+| mar 12 ene | 36 · Caza, pesca y animales |
 | jue 14 ene | 29 · Mejores armas |
+| vie 15 ene | 32 · Los atracos (sin spoilers) |
 | dom 17 ene | 23 · Ventas: 60 millones |
+| lun 18 ene | 37 · Vice City vs Miami real |
 | mié 20 ene | 27 · Platino y trofeos |
+| jue 21 ene | 35 · Ropa, pelo, tatuajes y gimnasio |
 | sáb 23 ene | 24 · GTA 6 en PC |
+| dom 24 ene | 39 · El móvil y sus apps |
 | mar 26 ene | 30 · Comprar casas y garajes |
+| mié 27 ene | 31 · Radios y música |
 | vie 29 ene | 28 · Actividades y coleccionables |
+| sáb 30 ene | 40 · ¿Merece la pena la Ultimate? |
 
-Datos verificados con fuentes publicadas hasta el 21 de diciembre de 2026 (Game Awards: Beebom, IBTimes; parches: tbreak, Engadget, RockstarINTEL; ventas: Take-Two 20/11 y estimaciones de Alinea Analytics; online: informe de Kotaku del 9/12; PC: GamesBeat, Hypebeast; guías: GTABase, VGC, Dexerto, GamesRadar, KeenGamer). Las guías (coches, armas, trofeos, coleccionables, garajes) usan cifras de guías publicadas que no siempre coinciden: los guiones lo dicen. Antes de publicar cada vídeo, comprueba si Rockstar ha anunciado algo nuevo (online, PC, parches).
+Datos verificados con fuentes publicadas hasta el 22 de diciembre de 2026 (radios: Vice, KeenGamer, GTABase; robos y atracos: AlcastHQ, RankedBoost, OutputLag, TimeSaver; vehículos: OpenLeonida, GamerTagMythras; personalización: Dotesports; caza: Red Bull, GameSpot; Miami: GTA BOOM, Dexerto; trucos: PC Gamer, RockstarINTEL, GamesRadar; móvil: Beebom, Game Rant; Ultimate: Vice, games.gg; Game Awards: Beebom, IBTimes; parches: tbreak, Engadget, RockstarINTEL; ventas: Take-Two 20/11 y estimaciones de Alinea Analytics; online: informe de Kotaku del 9/12; PC: GamesBeat, Hypebeast; guías: GTABase, VGC, Dexerto, GamesRadar, KeenGamer). Las guías (coches, armas, trofeos, coleccionables, garajes) usan cifras de guías publicadas que no siempre coinciden: los guiones lo dicen. Antes de publicar cada vídeo, comprueba si Rockstar ha anunciado algo nuevo (online, PC, parches).
 
 ## Antes de publicar — revisa esto
 
