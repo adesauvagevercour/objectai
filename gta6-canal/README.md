@@ -61,6 +61,16 @@ videos/NN_nombre/
 38. **15 cosas que GTA 6 NO te explica: trucos y mecánicas ocultas** — 2:06 de voz, 10 escenas
 39. **El MÓVIL de GTA 6: todas las APPS y cómo funcionan las redes sociales** — 2:10 de voz, 10 escenas
 40. **GTA 6 Edición ULTIMATE: ¿merece la pena pagar la mejora ahora?** — 2:16 de voz, 10 escenas
+41. **GTA 6: todas las MISIONES SECUNDARIAS de Extraños y Locos (y cuáles puedes perder)** — 2:16 de voz, 10 escenas
+42. **¿Cuántos FINALES tiene GTA 6? Cómo se decide el tuyo (SIN SPOILERS)** — 2:05 de voz, 10 escenas
+43. **GTA 6 vs GTA 5: TODAS las diferencias (mapa, protagonistas, policía y más)** — 2:16 de voz, 10 escenas
+44. **GTA 6: los MEJORES AJUSTES de imagen en PS5, PS5 Pro y Xbox (HDR, desenfoque y más)** — 2:26 de voz, 10 escenas
+45. **GTA 6: todo lo que puedes PERDER para siempre (haz esto antes de avanzar)** — 2:03 de voz, 10 escenas
+46. **Jason y Lucia: cómo SUBIR la RELACIÓN en GTA 6 (y por qué importa para el final)** — 2:04 de voz, 10 escenas
+47. **Los HURACANES de GTA 6: cómo desbloquearlos y cómo funciona el clima de Leonida** — 2:07 de voz, 10 escenas
+48. **GTA 6: TUNING y TALLERES, cómo mejorar tu coche (los 14 talleres y cuál elegir)** — 2:06 de voz, 10 escenas
+49. **Los AHORROS FAMILIARES de GTA 6: cómo funcionan y por qué no debes ignorarlos** — 2:03 de voz, 10 escenas
+50. **GTA 6 en 2027: qué esperar (PC, ONLINE, parches y lo que NO está confirmado)** — 2:12 de voz, 10 escenas
 Recomendación: sube 1–4 el jueves (búsquedas del día de salida: hora, idioma, espacio, precio) y el resto escalonado durante el fin de semana.
 
 
@@ -92,6 +102,25 @@ Montados y listos para subir: `NN_nombre_FINAL.mp4` + `miniatura.png` + `NN_nomb
 | sáb 30 ene | 40 · ¿Merece la pena la Ultimate? |
 
 Datos verificados con fuentes publicadas hasta el 22 de diciembre de 2026 (radios: Vice, KeenGamer, GTABase; robos y atracos: AlcastHQ, RankedBoost, OutputLag, TimeSaver; vehículos: OpenLeonida, GamerTagMythras; personalización: Dotesports; caza: Red Bull, GameSpot; Miami: GTA BOOM, Dexerto; trucos: PC Gamer, RockstarINTEL, GamesRadar; móvil: Beebom, Game Rant; Ultimate: Vice, games.gg; Game Awards: Beebom, IBTimes; parches: tbreak, Engadget, RockstarINTEL; ventas: Take-Two 20/11 y estimaciones de Alinea Analytics; online: informe de Kotaku del 9/12; PC: GamesBeat, Hypebeast; guías: GTABase, VGC, Dexerto, GamesRadar, KeenGamer). Las guías (coches, armas, trofeos, coleccionables, garajes) usan cifras de guías publicadas que no siempre coinciden: los guiones lo dicen. Antes de publicar cada vídeo, comprueba si Rockstar ha anunciado algo nuevo (online, PC, parches).
+
+## Febrero 2027 (vídeos 41–50)
+
+Subida a las 18:00 (hora de Madrid).
+
+| Fecha | Vídeo |
+|---|---|
+| mar 2 feb | 41 · Misiones secundarias: Extraños y Locos |
+| jue 4 feb | 44 · Mejores ajustes de imagen |
+| sáb 6 feb | 43 · GTA 6 vs GTA 5 |
+| mar 9 feb | 45 · Todo lo que puedes perder |
+| jue 11 feb | 47 · Huracanes y clima |
+| dom 14 feb | 46 · Relación de Jason y Lucia (San Valentín) |
+| mar 16 feb | 48 · Tuning y talleres |
+| vie 19 feb | 49 · Ahorros familiares |
+| lun 22 feb | 42 · ¿Cuántos finales tiene? (sin spoilers) |
+| jue 25 feb | 50 · Qué esperar en 2027 |
+
+Datos verificados con fuentes publicadas hasta el 22 de diciembre de 2026 (misiones secundarias: AlcastHQ, PowerPyx, Vice, games.gg; finales: GTABase, Outputlag, GTADojo, Digit; comparativa con GTA 5: Red Bull y mediciones de la comunidad; ajustes: OutputLag, playgta6, GTA-Xtreme, gta6notebook; perdibles: gtaculture, gtascoop, lootmapped; relación y ahorros: G2A, GTABites, gta6.house; clima: Forbes/Game Informer, gtascoop, grandtheft.gg; tuning: KeenGamer, gta.guide, GTA Boss; futuro: GamesBeat, Dotesports, tbreak, Vice). Rockstar no publica cifras oficiales de finales ni de misiones: los guiones lo dicen. Antes de cada vídeo, sobre todo el 50, comprueba si Rockstar o Take-Two han anunciado algo (PC, online, parches).
 
 ## Antes de publicar — revisa esto
 
